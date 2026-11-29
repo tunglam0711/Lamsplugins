@@ -1,0 +1,1245 @@
+[
+  {
+    "iconUrl": "https://raw.githubusercontent.com/google/material-design-icons/master/png/toggle/toggle_on/materialicons/24dp/2x/baseline_toggle_on_black_24dp.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 252098,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "dmin",
+      "SIX"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 9,
+    "internalName": "1DPI",
+    "description": "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1DPI.cs3",
+    "name": "1DPI"
+  },
+  {
+    "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 106740,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "anhdaden",
+      "SIX"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 9,
+    "internalName": "1Sync",
+    "description": "Đồng bộ cài đặt và lịch sử xem giữa các thiết bị (GitHub repo + branch)",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Sync.cs3",
+    "name": "1Sync"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://allshorts.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 132263,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "hung319"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "AllShorts",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/AllShorts.cs3",
+    "name": "AllShorts"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://Anikototv.to&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 72805,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "OVA"
+    ],
+    "version": 13,
+    "internalName": "Anikoto",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Anikoto.cs3",
+    "name": "Anikoto"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/Anime47.best.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 83024,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 21,
+    "internalName": "Anime47",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Anime47.cs3",
+    "name": "Anime47"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://animehay.tv&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 67208,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 22,
+    "internalName": "Animehay",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animehay.cs3",
+    "name": "Animehay"
+  },
+  {
+    "iconUrl": "https://animesub.site/Theme_Anime/img/favicon-32x32.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 75326,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "Cartoons",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "Animet",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animet.cs3",
+    "name": "Animet"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://animevietsub.vc&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 91997,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie"
+    ],
+    "version": 47,
+    "internalName": "Animevietsub",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animevietsub.cs3",
+    "name": "Animevietsub"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/animex.one.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 71300,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 10,
+    "internalName": "AnimeX",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/AnimeX.cs3",
+    "name": "AnimeX"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anyshort.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73585,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "hung319"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "AnyShort",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/AnyShort.cs3",
+    "name": "AnyShort"
+  },
+  {
+    "iconUrl": "https://www.asu.baby/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 77701,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "AsianDrama"
+    ],
+    "version": 18,
+    "internalName": "ASUPNIMER",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ASUPNIMER.cs3",
+    "name": "ASUPNIMER"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/freetube.com.mx.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 62889,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 11,
+    "internalName": "BluPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/BluPhim.cs3",
+    "name": "BluPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://camuoivietsub.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 69974,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "CamuoiVietsub",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/CamuoiVietsub.cs3",
+    "name": "CamuoiVietsub"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/ChanChan.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73511,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "ChanChan",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ChanChan.cs3",
+    "name": "ChanChan"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/ChanChanLuuPhim.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73595,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "ChanChanLuuPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ChanChanLuuPhim.cs3",
+    "name": "ChanChanLuuPhim"
+  },
+  {
+    "iconUrl": "https://chill.phim.city/favicon/favicon-32x32.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 74974,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "dmin"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "ChillPhimCity",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ChillPhimCity.cs3",
+    "name": "ChillPhimCity"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/assets/chophim.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73867,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Chophim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Chophim.cs3",
+    "name": "Chophim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://clbphimxua.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 61233,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 9,
+    "internalName": "CLBPhimXua",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/CLBPhimXua.cs3",
+    "name": "CLBPhimXua"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.coigiday.xyz&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 81744,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "CoigiDay",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/CoigiDay.cs3",
+    "name": "CoigiDay"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://danet.vn&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 62717,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "Danet",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Danet.cs3",
+    "name": "Danet"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dhmedia.top&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 71954,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DHMedia",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/DHMedia.cs3",
+    "name": "DHMedia"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/Dramaora.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 64089,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "Dramaora",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Dramaora.cs3",
+    "name": "Dramaora"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/fsharetv.com.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 68902,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "FshareTV",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/FshareTV.cs3",
+    "name": "FshareTV"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://gamomephim.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 58339,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "GamomePhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/GamomePhim.cs3",
+    "name": "GamomePhim"
+  },
+  {
+    "iconUrl": "https://hdvnn.xyz/assets/favico.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73133,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 10,
+    "internalName": "HDVNN",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HDVNN.cs3",
+    "name": "HDVNN"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hhhtq.team&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 89005,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 1,
+    "internalName": "HHHTQ",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HHHTQ.cs3",
+    "name": "HHHTQ"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/HHPanda.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 81744,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "HHPanda",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HHPanda.cs3",
+    "name": "HHPanda"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hoathinh3d.ad&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 76174,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 11,
+    "internalName": "HoatHinh3D",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HoatHinh3D.cs3",
+    "name": "HoatHinh3D"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 60324,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 8,
+    "internalName": "KhoPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/KhoPhim.cs3",
+    "name": "KhoPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kkphim.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 76407,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 25,
+    "internalName": "KKPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/KKPhim.cs3",
+    "name": "KKPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://langlangson.xyz&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 75381,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "LangLangSon",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/LangLangSon.cs3",
+    "name": "LangLangSon"
+  },
+  {
+    "iconUrl": "https://lauphimhay.com/favicon/icon-256.png?v=1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 85669,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 12,
+    "internalName": "LauPhimHay",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/LauPhimHay.cs3",
+    "name": "LauPhimHay"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/narto-drama.com.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 82342,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 13,
+    "internalName": "NartoDrama",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NartoDrama.cs3",
+    "name": "NartoDrama"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://netshort.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 74066,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "NetShort",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NetShort.cs3",
+    "name": "NetShort"
+  },
+  {
+    "iconUrl": "https://phim.nguonc.com/public/images/Logo/logonc.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 86637,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 32,
+    "internalName": "NguonC",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NguonC.cs3",
+    "name": "NguonC"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://onflix.lat&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 89519,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 16,
+    "internalName": "Onflix",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Onflix.cs3",
+    "name": "Onflix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=500phim.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 72673,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 8,
+    "internalName": "Phim500",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Phim500.cs3",
+    "name": "Phim500"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimbom.us&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 61721,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "PhimBom",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimBom.cs3",
+    "name": "PhimBom"
+  },
+  {
+    "iconUrl": "https://www.1phim22.com/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73055,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 20,
+    "internalName": "PhimDinhCao",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCao.cs3",
+    "name": "PhimDinhCao"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmhdc.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 120423,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 21,
+    "internalName": "PhimHDC",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimHDC.cs3",
+    "name": "PhimHDC"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 72899,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 7,
+    "internalName": "PhimNgan",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimNgan.cs3",
+    "name": "PhimNgan"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/PhimSea.com.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 69054,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 11,
+    "internalName": "PhimSea",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimSea.cs3",
+    "name": "PhimSea"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/ridomovies.su.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 116396,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "RidoMovies",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/RidoMovies.cs3",
+    "name": "RidoMovies"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://rophim.bar&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 71243,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Zetta"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 11,
+    "internalName": "RoPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/RoPhim.cs3",
+    "name": "RoPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.rophim.at&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 74250,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Zetta"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 13,
+    "internalName": "RoPhimSoy",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/RoPhimSoy.cs3",
+    "name": "RoPhimSoy"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.shortflix.net&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 60678,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "ShortFlix",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ShortFlix.cs3",
+    "name": "ShortFlix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.sieutamphim.fun&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 75495,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Cartoon"
+    ],
+    "version": 11,
+    "internalName": "Sieutamphim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Sieutamphim.cs3",
+    "name": "Sieutamphim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://theshortfilmshow.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 60382,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "TheShortFilmShow",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TheShortFilmShow.cs3",
+    "name": "TheShortFilmShow"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://topcartoons.tv&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 57328,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "TopCartoons",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TopCartoons.cs3",
+    "name": "TopCartoons"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://truyenhh3d.com&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 63501,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "TruyenHH3D",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TruyenHH3D.cs3",
+    "name": "TruyenHH3D"
+  },
+  {
+    "iconUrl": "https://tutien.com.vn/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 60510,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TuTienTV",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TuTienTV.cs3",
+    "name": "TuTienTV"
+  },
+  {
+    "iconUrl": "https://vicdn.cc/vicdn.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 60344,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 7,
+    "internalName": "ViCDN",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ViCDN.cs3",
+    "name": "ViCDN"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/vn2c.my.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 70505,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "Vn2c",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Vn2c.cs3",
+    "name": "Vn2c"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/vsmov.com.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 76030,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "VSMOV",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/VSMOV.cs3",
+    "name": "VSMOV"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/VuTruPhim.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 76879,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "VuTruPhim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/VuTruPhim.cs3",
+    "name": "VuTruPhim"
+  },
+  {
+    "iconUrl": "https://xem20.net/storage/poster1/download.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 109776,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 30,
+    "internalName": "Xem20",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Xem20.cs3",
+    "name": "Xem20"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 83337,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 38,
+    "internalName": "Yanhh3d",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Yanhh3d.cs3",
+    "name": "Yanhh3d"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://yini.tv&sz=256",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 66807,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "YiniTV",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/YiniTV.cs3",
+    "name": "YiniTV"
+  },
+  {
+    "iconUrl": "https://yumei-anime.com/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 64436,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "Cartoon",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "YumeiAnime",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/YumeiAnime.cs3",
+    "name": "YumeiAnime"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/h0dev/0cs3/movie/Zophim.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 68391,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "SIX"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "Zophim",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Zophim.cs3",
+    "name": "Zophim"
+  }
+]

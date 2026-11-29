@@ -1,0 +1,8 @@
+{
+  "name": "Lam's Plugins",
+  "description": "Kho plugin Cloudstream của Lamsplugins",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/plugins.json"
+  ]
+}
