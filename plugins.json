@@ -1,5 +1,5 @@
 [
-{
+  {
     "iconUrl": "https://raw.githubusercontent.com/google/material-design-icons/master/png/toggle/toggle_on/materialicons/24dp/2x/baseline_toggle_on_black_24dp.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
@@ -823,6 +823,27 @@
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimHDC.cs3",
     "name": "PhimHDC"
+  },
+  {
+    "iconUrl": "",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 228608,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "tunglam0711"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 21,
+    "internalName": "PhimLongTieng",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimLongTieng.cs3",
+    "name": "PhimLongTiengProvider"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
