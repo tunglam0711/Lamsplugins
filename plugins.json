@@ -825,7 +825,7 @@
     "name": "PhimHDC"
   },
   {
-    "iconUrl": "",
+    "iconUrl": "https://www.1phim22.com/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
     "fileSize": 228608,
@@ -840,10 +840,10 @@
       "Anime"
     ],
     "version": 21,
-    "internalName": "PhimLongTieng",
+    "internalName": "PhimLongTiengProvider",
     "description": "",
-    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimLongTieng.cs3",
-    "name": "PhimLongTiengProvider"
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimLongTiengProvider.cs3",
+    "name": "Phim Lồng Tiếng"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
