@@ -786,7 +786,7 @@
     "iconUrl": "https://www.1phim22.com/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 73236,
+    "fileSize": 73171,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -796,7 +796,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "PhimDinhCao",
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCao.cs3",
