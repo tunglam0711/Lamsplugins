@@ -806,7 +806,7 @@
     "iconUrl": "https://ww1.baprang.net/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 73618,
+    "fileSize": 73718,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -817,11 +817,11 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 6,
-    "internalName": "Bắp Rang",
+    "version": 8,
+    "internalName": "PhimDinhCaoNew",
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCaoNew.cs3",
-    "name": "PhimDinhCaoNew"
+    "name": "Bắp Rang"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmhdc.com&sz=256",
