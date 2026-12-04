@@ -803,6 +803,27 @@
     "name": "PhimDinhCao"
   },
   {
+    "iconUrl": "",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
+    "fileSize": 73462,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "tunglam0711"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "PhimDinhCaoNew",
+    "description": "",
+    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCaoNew.cs3",
+    "name": "PhimDinhCaoNew"
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmhdc.com&sz=256",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
@@ -823,27 +844,6 @@
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimHDC.cs3",
     "name": "PhimHDC"
-  },
-  {
-    "iconUrl": "https://www.1phim22.com/favicon.ico",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 225603,
-    "status": 1,
-    "language": "vi",
-    "authors": [
-      "tunglam0711"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "version": 21,
-    "internalName": "PhimLongTiengProvider",
-    "description": "",
-    "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimLongTiengProvider.cs3",
-    "name": "Phim Lồng Tiếng"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
