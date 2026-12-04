@@ -806,7 +806,7 @@
     "iconUrl": "",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 73462,
+    "fileSize": 73572,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -817,7 +817,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 2,
+    "version": 4,
     "internalName": "PhimDinhCaoNew",
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCaoNew.cs3",
