@@ -347,11 +347,11 @@
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Chophim.cs3",
     "name": "Chophim"
   },
-  {
+   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://clbphimxua.com&sz=256",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 61233,
+    "fileSize": 61925,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -362,7 +362,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "CLBPhimXua",
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/CLBPhimXua.cs3",
@@ -827,7 +827,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmhdc.com&sz=256",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tunglam0711/Lamsplugins",
-    "fileSize": 120673,
+    "fileSize": 161799,
     "status": 1,
     "language": "vi",
     "authors": [
@@ -839,7 +839,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 21,
+    "version": 42,
     "internalName": "PhimHDC",
     "description": "",
     "url": "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimHDC.cs3",
