@@ -1,0 +1,878 @@
+[
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/assets/1DPI.png",
+        "fileHash":  "sha256-f85c7e0cd66662ba441dd4d823d3e654b0cd7b49421f45dec84bbe1e94aae6bb",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  252626,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Others"
+                    ],
+        "version":  10,
+        "internalName":  "1DPI",
+        "description":  "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1DPI.cs3",
+        "name":  "1DPI"
+    },
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/assets/1Home.png",
+        "fileHash":  "sha256-f487da45b4797260fd4dba6f859c1a79c7e389a938cc5d2e41ef69fd4c041a91",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  138881,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime",
+                        "AsianDrama"
+                    ],
+        "version":  2,
+        "internalName":  "1Home",
+        "description":  "Meta-Provider & Smart Home: gộp các mục trang chủ và tìm kiếm đa nguồn từ các extension đã cài, hỗ trợ Trending Everywhere, Fresh Across Sources, Surprise Me, cache và theo dõi sức khỏe nguồn.",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Home.cs3",
+        "name":  "1Home"
+    },
+    {
+        "iconUrl":  "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
+        "fileHash":  "sha256-1fd28c62ea0e838e1d080733fe6bcb321b72003e6f1c17ddc400e2a2abbb49e2",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  132951,
+        "status":  1,
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Others"
+                    ],
+        "version":  10,
+        "internalName":  "1Sync",
+        "description":  "Đồng bộ cài đặt và lịch sử xem giữa các thiết bị (GitHub repo + branch)",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Sync.cs3",
+        "name":  "1Sync"
+    },
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/assets/1SyncPlus.png",
+        "fileHash":  "sha256-8d46ca6089a3ae410f3e783b67f5c6ddcc77a0927dac58ecd42ab72425d3687f",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  203329,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Others"
+                    ],
+        "version":  8,
+        "internalName":  "1Sync+",
+        "description":  "Đồng bộ đa thiết bị & Điều khiển từ xa qua PocketBase (luôn nén GZIP-9, E2EE AES-256-GCM, Pure Realtime SSE, đa Profile, backup cả tài khoản MAL/AniList/Kitsu/Simkl/OpenSubtitles/SubDL/AnimeSkip).",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Sync+.cs3",
+        "name":  "1Sync+"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/Anime47.best.ico",
+        "fileHash":  "sha256-e7151ceac2084bdf0d855b9b359f6e38e7d8469895d942dfe8f859158d2f650f",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  83505,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Anime"
+                    ],
+        "version":  21,
+        "internalName":  "Anime47",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Anime47.cs3",
+        "name":  "Anime47"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://animehay.tv&sz=256",
+        "fileHash":  "sha256-0cd2566d1a45da4c96648dc02646a23248030d3d8d8f35eabed64bdb1ec8928f",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  73043,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "OVA"
+                    ],
+        "version":  24,
+        "internalName":  "Animehay",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animehay.cs3",
+        "name":  "Animehay"
+    },
+    {
+        "iconUrl":  "https://animesub.site/Theme_Anime/img/favicon-32x32.png",
+        "fileHash":  "sha256-23bbc54407fff5715dcf272be280799f83f6d5ba768ac07f49ccc7a4ece3be06",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  75842,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "OVA",
+                        "Cartoons",
+                        "TvSeries"
+                    ],
+        "version":  19,
+        "internalName":  "Animet",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animet.cs3",
+        "name":  "Animet"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://animevietsub.vc&sz=256",
+        "fileHash":  "sha256-94595a2f1fb5aba3b532ea55f2efeba4b0fac4a4ed337b17ba1356ffe0374659",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  127917,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Anime",
+                        "Cartoon",
+                        "Movie"
+                    ],
+        "version":  71,
+        "internalName":  "Animevietsub",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Animevietsub.cs3",
+        "name":  "Animevietsub"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/animex.one.ico",
+        "fileHash":  "sha256-f9a9ff9534f303534b0e299ebfa028278af1363a3b3f97ff0235a753901638e0",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  71882,
+        "status":  1,
+        "language":  "en",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Anime"
+                    ],
+        "version":  10,
+        "internalName":  "AnimeX",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/AnimeX.cs3",
+        "name":  "AnimeX"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/freetube.com.mx.ico",
+        "fileHash":  "sha256-04873dac228a1c047c1a1a34872d856d97654e14c2455d0651d56484a5404475",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  63555,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries"
+                    ],
+        "version":  11,
+        "internalName":  "BluPhim",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/BluPhim.cs3",
+        "name":  "BluPhim"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://clbphimxua.com&sz=256",
+        "fileHash":  "sha256-782c9feed0dc53e6f172c17b4bf86b3e4deeea367cef56fb2a6d804b7093df5c",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  61925,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  10,
+        "internalName":  "CLBPhimXua",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/CLBPhimXua.cs3",
+        "name":  "CLBPhimXua"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://danet.vn&sz=256",
+        "fileHash":  "sha256-23536e7c32af14b0b98b58bff41447bef28938272acd85ccbc1d65e10b00c173",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  63286,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  2,
+        "internalName":  "Danet",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Danet.cs3",
+        "name":  "Danet"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/fsharetv.com.ico",
+        "fileHash":  "sha256-39ee3b4004183c37dfa2c553b72aac9d9e1377f847b5f6ee529ac8ab77138aba",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  69375,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "version":  6,
+        "internalName":  "FshareTV",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/FshareTV.cs3",
+        "name":  "FshareTV"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://gamo.page&sz=256",
+        "fileHash":  "sha256-5e90cb071f9ec12898cd707d853c98ade49067fde657a51713653a6079372f8a",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  59037,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  6,
+        "internalName":  "GamomePhim",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/GamomePhim.cs3",
+        "name":  "GamomePhim"
+    },
+    {
+        "iconUrl":  "https://hdvnn.xyz/assets/favico.png",
+        "fileHash":  "sha256-0753980ea983f91d24ce31b0def273f570ab5f9d9c0b03883d5829f66e81ca24",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  73571,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime",
+                        "AsianDrama"
+                    ],
+        "version":  11,
+        "internalName":  "HDVNN",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HDVNN.cs3",
+        "name":  "HDVNN"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://hhhtq.team&sz=256",
+        "fileHash":  "sha256-aa891ab7f314f2291f46f0837642d626d69ed76afc4a78f80bb3ee470108e511",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  89998,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime",
+                        "Cartoon"
+                    ],
+        "version":  2,
+        "internalName":  "HHHTQ",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HHHTQ.cs3",
+        "name":  "HHHTQ"
+    },
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/assets/HHPanda.png",
+        "fileHash":  "sha256-dddf61bdaceb815193e9447838081932593fdb5a4b7b7a6ab1e7b37299344c0d",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  82241,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  9,
+        "internalName":  "HHPanda",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HHPanda.cs3",
+        "name":  "HHPanda"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://hoathinh3d.ad&sz=256",
+        "fileHash":  "sha256-6eb8f009ac4cca02ba368398ab2c444d3e83f9a8f87e7c596093329fcd38a251",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  75202,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Cartoon"
+                    ],
+        "version":  12,
+        "internalName":  "HoatHinh3D",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/HoatHinh3D.cs3",
+        "name":  "HoatHinh3D"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://kkphim.com&sz=256",
+        "fileHash":  "sha256-63e0b07c4312c8fd370d6047019cbc0e30ebc69d911b403bd644a9357048adcb",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  75623,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries"
+                    ],
+        "version":  26,
+        "internalName":  "KKPhim",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/KKPhim.cs3",
+        "name":  "KKPhim"
+    },
+    {
+        "iconUrl":  "https://lauphimhay.com/favicon/icon-256.png?v=1",
+        "fileHash":  "sha256-84a405d540c6bc0045af1d35fb7ccd65851b4fff77c1842e2d4ad9f044b99a81",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  86145,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama",
+                        "Anime"
+                    ],
+        "version":  13,
+        "internalName":  "LauPhimHay",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/LauPhimHay.cs3",
+        "name":  "LauPhimHay"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/narto-drama.com.ico",
+        "fileHash":  "sha256-e8ab2e9cdfd65f493cfdc1573d5111530274a6a8f5d0bd30ff469ddaed967021",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  82852,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  13,
+        "internalName":  "NartoDrama",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NartoDrama.cs3",
+        "name":  "NartoDrama"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://netanime.tv&sz=256",
+        "fileHash":  "sha256-c43404a937e396e772e151cb118552cb117db0104fdcb1537098b476a116a295",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  76121,
+        "status":  1,
+        "language":  "en",
+        "authors":  [
+                        "recloudstream"
+                    ],
+        "tvTypes":  [
+                        "Anime",
+                        "AnimeMovie",
+                        "OVA"
+                    ],
+        "version":  1,
+        "internalName":  "NetAnime",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NetAnime.cs3",
+        "name":  "NetAnime"
+    },
+    {
+        "iconUrl":  "https://phim.nguonc.com/public/images/Logo/logonc.png",
+        "fileHash":  "sha256-6dfcf32936bfe1b8a53ca31bc9042e5456b3f06384941899814064bb428ee2be",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  87120,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries"
+                    ],
+        "version":  32,
+        "internalName":  "NguonC",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NguonC.cs3",
+        "name":  "NguonC"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://onflix.lat&sz=256",
+        "fileHash":  "sha256-a8b05f6a381671b33a3ba6a145f6e908e0dcb5fd2baa8d53b30826929d794ad8",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  89990,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime"
+                    ],
+        "version":  16,
+        "internalName":  "Onflix",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Onflix.cs3",
+        "name":  "Onflix"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=500phim.net&sz=256",
+        "fileHash":  "sha256-8e7077e2b0227e478fbabcd68f9622baa09cdba00b1aaaef8ffe06635012ce2f",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  79158,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  9,
+        "internalName":  "Phim500",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Phim500.cs3",
+        "name":  "Phim500"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://phimbom.us&sz=256",
+        "fileHash":  "sha256-088143f22d00890ac4f3979214bec4e090a2b46cf9c2d65df3d1c77513b380ff",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  62419,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  5,
+        "internalName":  "PhimBom",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimBom.cs3",
+        "name":  "PhimBom"
+    },
+    {
+        "iconUrl":  "https://www.1phim22.com/favicon.ico",
+        "fileHash":  "sha256-8ffe3ffab1a96f4ecdf72d42edf094efaa7a9e6194b8f75df7c5dc6bdb875721",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  92186,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  25,
+        "internalName":  "PhimDinhCao",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCao.cs3",
+        "name":  "PhimDinhCao"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://baprang4.com&sz=256",
+        "fileHash":  "sha256-42fd01bf43a47b841fe6162b440d170279f5146def827afa0ba6c56ff8b29045",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  73701,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  9,
+        "internalName":  "PhimDinhCaoNew",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCaoNew.cs3",
+        "name":  "Bắp Rang"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=phimhdcss.com&sz=256",
+        "fileHash":  "sha256-950b92a25f21ada3302b74abf129ce2649ad11a1ad1be1d2f07a89859fdfb99d",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  161799,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "Anime",
+                        "AsianDrama"
+                    ],
+        "version":  42,
+        "internalName":  "PhimHDC",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimHDC.cs3",
+        "name":  "PhimHDC"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
+        "fileHash":  "sha256-f4c821493f447b3650e6a7f3914eb92eaedc7f41cc4f81c673e8d250e46c191e",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  79075,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  8,
+        "internalName":  "PhimNgan",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimNgan.cs3",
+        "name":  "PhimNgan"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/PhimSea.com.ico",
+        "fileHash":  "sha256-553f20d8137b516f14b6841de568aa641687b9226b2dc53a4b90b3ff64e2ce87",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  71266,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries"
+                    ],
+        "version":  12,
+        "internalName":  "PhimSea",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimSea.cs3",
+        "name":  "PhimSea"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://rophim.bar&sz=256",
+        "fileHash":  "sha256-25df90e3f9a1ddd4275bc1f6a9c8b5d1a3b0c77cb2397c130934a4c704350e00",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  71934,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie",
+                        "Anime"
+                    ],
+        "version":  12,
+        "internalName":  "RoPhim",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/RoPhim.cs3",
+        "name":  "RoPhim"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://www.rophim.dev&sz=256",
+        "fileHash":  "sha256-97f2629ac5ed7c866a46b5ae5847bf6bc38b3533bd0c76610f3d2e9dbc21dc05",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  76701,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie",
+                        "Anime"
+                    ],
+        "version":  14,
+        "internalName":  "RoPhimSoy",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/RoPhimSoy.cs3",
+        "name":  "RoPhimSoy"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://www.sieutamphim.fun&sz=256",
+        "fileHash":  "sha256-819b8f964fb5ab89e6bb1de8b5294c341f47257a230bc70c1b8d416c33f48d07",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  75933,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama",
+                        "Cartoon"
+                    ],
+        "version":  12,
+        "internalName":  "Sieutamphim",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Sieutamphim.cs3",
+        "name":  "Sieutamphim"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://truyenhh3d.com&sz=256",
+        "fileHash":  "sha256-f913e8a64e1cc127b5c1f385262402de52c3ca3c15d29003a0a4f0fafbaeff85",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  64013,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Anime",
+                        "Cartoon",
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  5,
+        "internalName":  "TruyenHH3D",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TruyenHH3D.cs3",
+        "name":  "TruyenHH3D"
+    },
+    {
+        "iconUrl":  "https://tutien.com.vn/favicon.ico",
+        "fileHash":  "sha256-08aad0c6d71b38926c7f6dfbb934733f6551a7844662df6f08d727e6047f4af1",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  61258,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Anime",
+                        "AnimeMovie",
+                        "Cartoon",
+                        "TvSeries"
+                    ],
+        "version":  1,
+        "internalName":  "TuTienTV",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/TuTienTV.cs3",
+        "name":  "TuTienTV"
+    },
+    {
+        "iconUrl":  "https://vicdn.cc/vicdn.png",
+        "fileHash":  "sha256-c221bda23c656d5774125e50e0f04538085dfe7d8c9fe4fef50fef4b393b5083",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  61053,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  7,
+        "internalName":  "ViCDN",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/ViCDN.cs3",
+        "name":  "ViCDN"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/vn2c.my.ico",
+        "fileHash":  "sha256-e7137e26dcde00eca31f332f12bb8b86393f89aace65cd74f0ec11b3a673d73e",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  71770,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  12,
+        "internalName":  "Vn2c",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Vn2c.cs3",
+        "name":  "Vn2c"
+    },
+    {
+        "iconUrl":  "https://icons.duckduckgo.com/ip3/vsmov.com.ico",
+        "fileHash":  "sha256-7db98acfc00aca9731b128af0dc4343242b3338aa63616d355e432b25dc77540",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  80809,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "Anime",
+                        "TvSeries"
+                    ],
+        "version":  19,
+        "internalName":  "VSMOV",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/VSMOV.cs3",
+        "name":  "VSMOV"
+    },
+    {
+        "iconUrl":  "https://xem20.net/storage/poster1/download.jpg",
+        "fileHash":  "sha256-fce5db010979bafdb971d52564a22db1af8efc54001187a3b48f3e0fff4d7c58",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  110306,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries",
+                        "AsianDrama"
+                    ],
+        "version":  30,
+        "internalName":  "Xem20",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Xem20.cs3",
+        "name":  "Xem20"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
+        "fileHash":  "sha256-fbe4a1f9b067d40abc28b7155ba38837a199d5b8b01f418bdeb671103fe99194",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  83365,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "Cartoon"
+                    ],
+        "version":  40,
+        "internalName":  "Yanhh3d",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Yanhh3d.cs3",
+        "name":  "Yanhh3d"
+    },
+    {
+        "iconUrl":  "https://yumei-anime.com/favicon.ico",
+        "fileHash":  "sha256-1f699b10b37dabb525e809e877caa1a859105287589cee64fe174fc4dea59801",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
+        "fileSize":  65153,
+        "status":  1,
+        "language":  "vi",
+        "authors":  [
+                        "Sodium"
+                    ],
+        "tvTypes":  [
+                        "AnimeMovie",
+                        "Anime",
+                        "OVA",
+                        "Cartoon",
+                        "TvSeries"
+                    ],
+        "version":  6,
+        "internalName":  "YumeiAnime",
+        "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/YumeiAnime.cs3",
+        "name":  "YumeiAnime"
+    }
+]

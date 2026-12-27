@@ -1,0 +1,9 @@
+{
+    "name":  "Lamsplugins",
+    "description":  "CloudStream 3 Vietnamese plugins collection",
+    "iconUrl":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/assets/icon.png",
+    "manifestVersion":  1,
+    "pluginLists":  [
+                        "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/plugins.json"
+                    ]
+}
