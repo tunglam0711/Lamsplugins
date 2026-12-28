@@ -814,10 +814,10 @@
     },
     {
         "iconUrl":  "https://xem20.net/storage/poster1/download.jpg",
-        "fileHash":  "sha256-fce5db010979bafdb971d52564a22db1af8efc54001187a3b48f3e0fff4d7c58",
+        "fileHash":  "sha256-007e5b0c75642883701904d03f50e3685f3d7d9c0d49649961567cec8ebc9da1",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
-        "fileSize":  110306,
+        "fileSize":  111805,
         "status":  1,
         "language":  "vi",
         "authors":  [
@@ -828,7 +828,7 @@
                         "TvSeries",
                         "AsianDrama"
                     ],
-        "version":  30,
+        "version":  31,
         "internalName":  "Xem20",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/Xem20.cs3",
         "name":  "Xem20"
