@@ -15,7 +15,7 @@
                     ],
         "version":  10,
         "internalName":  "1DPI",
-        "description":  "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
+        "description":  "VÃ†Â°Ã¡Â»Â£t chÃ¡ÂºÂ·n DPI cho cÃ¡ÂºÂ£ app. CÃƒÂ³ DNS riÃƒÂªng nÃƒÂªn khÃƒÂ´ng bÃ¡Â»â€¹ lÃ¡Â»â€”i tÃƒÂªn miÃ¡Â»Ân. CÃƒÂ i xong tÃ¡Â»Â± bÃ¡ÂºÂ­t; bÃ¡ÂºÂ¥m nÃƒÂºt cÃƒÂ i Ã„â€˜Ã¡ÂºÂ·t cÃ¡Â»Â§a plugin Ã„â€˜Ã¡Â»Æ’ bÃ¡ÂºÂ­t/tÃ¡ÂºÂ¯t.",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1DPI.cs3",
         "name":  "1DPI"
     },
@@ -38,7 +38,7 @@
                     ],
         "version":  2,
         "internalName":  "1Home",
-        "description":  "Meta-Provider & Smart Home: gộp các mục trang chủ và tìm kiếm đa nguồn từ các extension đã cài, hỗ trợ Trending Everywhere, Fresh Across Sources, Surprise Me, cache và theo dõi sức khỏe nguồn.",
+        "description":  "Meta-Provider & Smart Home: gÃ¡Â»â„¢p cÃƒÂ¡c mÃ¡Â»Â¥c trang chÃ¡Â»Â§ vÃƒÂ  tÃƒÂ¬m kiÃ¡ÂºÂ¿m Ã„â€˜a nguÃ¡Â»â€œn tÃ¡Â»Â« cÃƒÂ¡c extension Ã„â€˜ÃƒÂ£ cÃƒÂ i, hÃ¡Â»â€” trÃ¡Â»Â£ Trending Everywhere, Fresh Across Sources, Surprise Me, cache vÃƒÂ  theo dÃƒÂµi sÃ¡Â»Â©c khÃ¡Â»Âe nguÃ¡Â»â€œn.",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Home.cs3",
         "name":  "1Home"
     },
@@ -57,7 +57,7 @@
                     ],
         "version":  10,
         "internalName":  "1Sync",
-        "description":  "Đồng bộ cài đặt và lịch sử xem giữa các thiết bị (GitHub repo + branch)",
+        "description":  "Ã„ÂÃ¡Â»â€œng bÃ¡Â»â„¢ cÃƒÂ i Ã„â€˜Ã¡ÂºÂ·t vÃƒÂ  lÃ¡Â»â€¹ch sÃ¡Â»Â­ xem giÃ¡Â»Â¯a cÃƒÂ¡c thiÃ¡ÂºÂ¿t bÃ¡Â»â€¹ (GitHub repo + branch)",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Sync.cs3",
         "name":  "1Sync"
     },
@@ -77,7 +77,7 @@
                     ],
         "version":  8,
         "internalName":  "1Sync+",
-        "description":  "Đồng bộ đa thiết bị & Điều khiển từ xa qua PocketBase (luôn nén GZIP-9, E2EE AES-256-GCM, Pure Realtime SSE, đa Profile, backup cả tài khoản MAL/AniList/Kitsu/Simkl/OpenSubtitles/SubDL/AnimeSkip).",
+        "description":  "Ã„ÂÃ¡Â»â€œng bÃ¡Â»â„¢ Ã„â€˜a thiÃ¡ÂºÂ¿t bÃ¡Â»â€¹ & Ã„ÂiÃ¡Â»Âu khiÃ¡Â»Æ’n tÃ¡Â»Â« xa qua PocketBase (luÃƒÂ´n nÃƒÂ©n GZIP-9, E2EE AES-256-GCM, Pure Realtime SSE, Ã„â€˜a Profile, backup cÃ¡ÂºÂ£ tÃƒÂ i khoÃ¡ÂºÂ£n MAL/AniList/Kitsu/Simkl/OpenSubtitles/SubDL/AnimeSkip).",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/1Sync+.cs3",
         "name":  "1Sync+"
     },
@@ -455,10 +455,10 @@
     },
     {
         "iconUrl":  "https://phim.nguonc.com/public/images/Logo/logonc.png",
-        "fileHash":  "sha256-6dfcf32936bfe1b8a53ca31bc9042e5456b3f06384941899814064bb428ee2be",
+        "fileHash":  "sha256-d54be5c01236bd9b50933acf758a2a31141c61e511c51a2f6c00086699e7c10e",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/tunglam0711/Lamsplugins",
-        "fileSize":  87120,
+        "fileSize":  87174,
         "status":  1,
         "language":  "vi",
         "authors":  [
@@ -469,7 +469,7 @@
                         "Anime",
                         "TvSeries"
                     ],
-        "version":  32,
+        "version":  33,
         "internalName":  "NguonC",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/NguonC.cs3",
         "name":  "NguonC"
@@ -576,7 +576,7 @@
         "version":  9,
         "internalName":  "PhimDinhCaoNew",
         "url":  "https://raw.githubusercontent.com/tunglam0711/Lamsplugins/main/PhimDinhCaoNew.cs3",
-        "name":  "Bắp Rang"
+        "name":  "BÃ¡ÂºÂ¯p Rang"
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=phimhdcss.com&sz=256",
